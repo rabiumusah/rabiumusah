@@ -1,4 +1,4 @@
-### Hi, I'm Rabiu Musah (PhD) 👋
+### Hi, I'm Rabiu Musah 👋
 I am a Mathematical and Computational Physicist at the **University for Development Studies (Nyankpala Campus)**, Ghana. 
 
 My code and models focus on the physics of sustainable energy production, storage, and the built environment—grounded in **West African and Sahelian contexts**.
